@@ -1,21 +1,20 @@
-## Hi there 👋
+## Hi there, I'm Luis 👋
 
 ### About me
-Ex [![MbLabs](https://img.shields.io/badge/-MBLABS-ff5733)](https://mblabs.com.br/) Working at  [![Arco Platform Ltd](https://img.shields.io/badge/-ArcoPlatform-fffff)](https://arcoeducacao.com.br/) . as a Software Engineer.<br>
-Bachelor Science in Software Engineering at UNB.<br>
-Antusiast in Software Architecture.<br>
-Check out my  [![portfolio website](https://img.shields.io/badge/-Website-21618c)](https://luisfurtadoaraujo.com)<br>
 
-### 🚧 Projects | Contributions (Public only)
-[![Cypress](https://img.shields.io/badge/-Cypress-4B7B5B)](https://www.cypress.io/) Fast, easy and reliable testing for anything that runs in a browser.<br>
-[![Alohomora](https://img.shields.io/badge/-Alohomora-c6f908)](https://github.com/Alohomora-team) Manage the flow of people in condominiums using biometric identification technologies.
+Engineering Manager II at [![Nubank](https://img.shields.io/badge/-Nubank-820AD1)](https://nubank.com.br/)<br>
+Previously at [![Arco Platform](https://img.shields.io/badge/-Arco%20Platform-0057FF)](https://arcoeducacao.com.br/) <br>
+B.Sc. in Software Engineering from the University of Brasília (UnB).<br>
+Passionate about engineering leadership, software architecture, and distributed systems.<br>
+Focused on building high-performing engineering teams and scalable, reliable software.<br>
 
-### ⚡ Technologies I use most
-* Backend: JavaScript/TypeScript, Python and Kotlin
-* Frontend: JavaScript/TypeScript, React, Angular, Vue.
-* Databases: PostgreSQL, MongoDB, Firestore, etc...
-* Cloud: AWS and GCP
+Check out my [![Portfolio](https://img.shields.io/badge/-Website-21618c)](https://luisfurtadoaraujo.com)
 
-### 📭 Contact Me
-[![Linkedin](https://img.shields.io/badge/-Linkedin-0e76a8)](https://linkedin.com/in/luis-furtado-)
-[![Personal email](https://img.shields.io/badge/-Email-b10e3b)](luiscesm1@gmail.com)
+### 🚧 Projects & Open Source Contributions
+
+[![Cypress](https://img.shields.io/badge/-Cypress-4B7B5B)](https://www.cypress.io/) Fast, easy, and reliable testing for anything that runs in a browser.<br>
+
+### 📭 Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2)](https://linkedin.com/in/luis-furtado-)
+[![Email](https://img.shields.io/badge/-Email-b10e3b)](mailto:luiscesm1@gmail.com)
