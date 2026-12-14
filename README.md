@@ -10,7 +10,7 @@ Focused on building high-performing engineering teams and scalable, reliable sof
 
 Check out my [![Portfolio](https://img.shields.io/badge/-Website-21618c)](https://luisfurtadoaraujo.com)
 
-### 🚧 Projects & Open Source Contributions
+### 🚧 Open Source Contributions
 
 [![Cypress](https://img.shields.io/badge/-Cypress-4B7B5B)](https://www.cypress.io/) Fast, easy, and reliable testing for anything that runs in a browser.<br>
 
